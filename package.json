@@ -1,0 +1,15 @@
+{
+  "name": "aggregation-demo",
+  "version": "1.0.0",
+  "description": "MongoDB Aggregation Demo Project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mongoose": "^8.0.0"
+  }
+}
